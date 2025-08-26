@@ -1,0 +1,19 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                       Starting Execution: '13 out of 14' test cases in the current suite                                       
+                                 Test Method: 'PostRegisterUserNegativeTC.validateUnsuccessfulRegisterResponse'                                 
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "400", status line: "HTTP/1.1 400 Bad Request" @10-08-2025 23:23:49.0073 PM
+[ReportManager] Actual response status code "400" matches the expected one "400". @10-08-2025 23:23:49.0074 PM
+[ReportManager] Handle response; POST | Target Status Code: 400 | Response Time: 239ms. @10-08-2025 23:23:49.0093 PM
+[ReportManager] Get response status code; 400. @10-08-2025 23:23:49.0094 PM
+[ReportManager] Assert that "400" is equal to "400". @10-08-2025 23:23:49.0096 PM
+[ReportManager] Expected "400", and actual "400" @10-08-2025 23:23:49.0099 PM
+[ReportManager] Expected "400", and actual "400" @10-08-2025 23:23:49.0100 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0101 PM
+[ReportManager] Get response jsonvalue; error. @10-08-2025 23:23:49.0104 PM
+[ReportManager] Assert that "Missing password" is equal to "Missing password". @10-08-2025 23:23:49.0107 PM
+[ReportManager] Expected "Missing password", and actual "Missing password" @10-08-2025 23:23:49.0109 PM
+[ReportManager] Expected "Missing password", and actual "Missing password" @10-08-2025 23:23:49.0110 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0111 PM

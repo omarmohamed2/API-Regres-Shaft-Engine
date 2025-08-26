@@ -1,0 +1,47 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '4 out of 14' test cases in the current suite                                        
+                                              Test Method: 'GetListAllResourcesTC.listAllResources'                                              
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "200", status line: "HTTP/1.1 200 OK" @10-08-2025 23:23:46.0211 PM
+[ReportManager] Actual response status code "200" is successful (Between 200 and 299). @10-08-2025 23:23:46.0214 PM
+[ReportManager] Handle response; GET | Response Time: 197ms. @10-08-2025 23:23:46.0239 PM
+[ReportManager] Get response status code; 200. @10-08-2025 23:23:46.0240 PM
+[ReportManager] Assert that "200" is equal to "200". @10-08-2025 23:23:46.0241 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:46.0241 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:46.0242 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0242 PM
+[ReportManager] Get response jsonvalue; page. @10-08-2025 23:23:46.0243 PM
+[ReportManager] Assert that "1" is equal to "1". @10-08-2025 23:23:46.0244 PM
+[ReportManager] Expected "1", and actual "1" @10-08-2025 23:23:46.0244 PM
+[ReportManager] Expected "1", and actual "1" @10-08-2025 23:23:46.0244 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0245 PM
+[ReportManager] Get response jsonvalue; per_page. @10-08-2025 23:23:46.0245 PM
+[ReportManager] Assert that "6" is equal to "6". @10-08-2025 23:23:46.0246 PM
+[ReportManager] Expected "6", and actual "6" @10-08-2025 23:23:46.0247 PM
+[ReportManager] Expected "6", and actual "6" @10-08-2025 23:23:46.0248 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0249 PM
+[ReportManager] Get response jsonvalue; total. @10-08-2025 23:23:46.0253 PM
+[ReportManager] Assert that "12" is equal to "12". @10-08-2025 23:23:46.0254 PM
+[ReportManager] Expected "12", and actual "12" @10-08-2025 23:23:46.0254 PM
+[ReportManager] Expected "12", and actual "12" @10-08-2025 23:23:46.0254 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0255 PM
+[ReportManager] Get response jsonvalue; total_pages. @10-08-2025 23:23:46.0257 PM
+[ReportManager] Assert that "2" is equal to "2". @10-08-2025 23:23:46.0258 PM
+[ReportManager] Expected "2", and actual "2" @10-08-2025 23:23:46.0258 PM
+[ReportManager] Expected "2", and actual "2" @10-08-2025 23:23:46.0258 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0259 PM
+[ReportManager] Get response jsonvalue; data[0].id. @10-08-2025 23:23:46.0260 PM
+[ReportManager] Assert that "1" is equal to "1". @10-08-2025 23:23:46.0262 PM
+[ReportManager] Expected "1", and actual "1" @10-08-2025 23:23:46.0262 PM
+[ReportManager] Expected "1", and actual "1" @10-08-2025 23:23:46.0263 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0263 PM
+[ReportManager] Assert that "true" is TRUE. @10-08-2025 23:23:46.0312 PM
+[ReportManager] Expected "true", and actual "true" @10-08-2025 23:23:46.0313 PM
+[ReportManager] Expected "true", and actual "true" @10-08-2025 23:23:46.0314 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0314 PM
+[ReportManager] Assert that "true" is TRUE. @10-08-2025 23:23:46.0316 PM
+[ReportManager] Expected "true", and actual "true" @10-08-2025 23:23:46.0317 PM
+[ReportManager] Expected "true", and actual "true" @10-08-2025 23:23:46.0317 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0319 PM

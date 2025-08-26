@@ -1,0 +1,18 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '9 out of 14' test cases in the current suite                                        
+                                          Test Method: 'GetUserNotFoundTC.validateUserNotFoundResponse'                                          
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "404", status line: "HTTP/1.1 404 Not Found" @10-08-2025 23:23:47.0920 PM
+[ReportManager] Actual response status code "404" matches the expected one "404". @10-08-2025 23:23:47.0921 PM
+[ReportManager] Handle response; GET | Target Status Code: 404 | Response Time: 261ms. @10-08-2025 23:23:47.0951 PM
+[ReportManager] Get response status code; 404. @10-08-2025 23:23:47.0952 PM
+[ReportManager] Assert that "404" is equal to "404". @10-08-2025 23:23:47.0953 PM
+[ReportManager] Expected "404", and actual "404" @10-08-2025 23:23:47.0953 PM
+[ReportManager] Expected "404", and actual "404" @10-08-2025 23:23:47.0953 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:47.0954 PM
+[ReportManager] Assert that "{}" is equal to "{}". @10-08-2025 23:23:47.0955 PM
+[ReportManager] Expected "{}", and actual "{}" @10-08-2025 23:23:47.0955 PM
+[ReportManager] Expected "{}", and actual "{}" @10-08-2025 23:23:47.0955 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:47.0955 PM

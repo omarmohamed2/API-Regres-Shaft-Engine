@@ -1,0 +1,24 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                       Starting Execution: '12 out of 14' test cases in the current suite                                       
+                                           Test Method: 'PostRegisterTC.validateRegisterUserResponse'                                           
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "200", status line: "HTTP/1.1 200 OK" @10-08-2025 23:23:48.0790 PM
+[ReportManager] Actual response status code "200" is successful (Between 200 and 299). @10-08-2025 23:23:48.0790 PM
+[ReportManager] Handle response; POST | Response Time: 235ms. @10-08-2025 23:23:48.0807 PM
+[ReportManager] Get response status code; 200. @10-08-2025 23:23:48.0807 PM
+[ReportManager] Assert that "200" is equal to "200". @10-08-2025 23:23:48.0808 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:48.0809 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:48.0809 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:48.0810 PM
+[ReportManager] Get response jsonvalue; id. @10-08-2025 23:23:48.0811 PM
+[ReportManager] Get response jsonvalue; token. @10-08-2025 23:23:48.0811 PM
+[ReportManager] Assert that "4" is not NULL. @10-08-2025 23:23:48.0812 PM
+[ReportManager] Expected "null", and actual "4" @10-08-2025 23:23:48.0813 PM
+[ReportManager] Expected "null", and actual "4" @10-08-2025 23:23:48.0813 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:48.0813 PM
+[ReportManager] Assert that "QpwL5tke4Pnpja7X4" is not NULL. @10-08-2025 23:23:48.0814 PM
+[ReportManager] Expected "null", and actual "QpwL5tke4Pnpja7X4" @10-08-2025 23:23:48.0814 PM
+[ReportManager] Expected "null", and actual "QpwL5tke4Pnpja7X4" @10-08-2025 23:23:48.0814 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:48.0815 PM

@@ -1,0 +1,18 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '1 out of 14' test cases in the current suite                                        
+                                             Test Method: 'DeleteUserTC.validateDeleteUserResponse'                                             
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "204", status line: "HTTP/1.1 204 No Content" @10-08-2025 23:23:41.0516 PM
+[ReportManager] Actual response status code "204" is successful (Between 200 and 299). @10-08-2025 23:23:41.0517 PM
+[ReportManager] Handle response; DELETE | Response Time: 751ms. @10-08-2025 23:23:41.0618 PM
+[ReportManager] Get response status code; 204. @10-08-2025 23:23:41.0619 PM
+[ReportManager] Assert that "204" is equal to "204". @10-08-2025 23:23:41.0674 PM
+[ReportManager] Expected "204", and actual "204" @10-08-2025 23:23:41.0719 PM
+[ReportManager] Expected "204", and actual "204" @10-08-2025 23:23:41.0722 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:41.0728 PM
+[ReportManager] Assert that "" is equal to "". @10-08-2025 23:23:41.0737 PM
+[ReportManager] Expected "", and actual "" @10-08-2025 23:23:41.0740 PM
+[ReportManager] Expected "", and actual "" @10-08-2025 23:23:41.0784 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:41.0785 PM

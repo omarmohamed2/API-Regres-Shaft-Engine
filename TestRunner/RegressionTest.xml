@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.1.dtd">
+<suite name="Regression suite">
+
+    <test name="Regression Test">
+        <classes>
+            <class name="GetUserTC"></class>
+            <class name="GetListSingleUser"></class>
+            <class name="GetUserNotFoundTC"></class>
+            <class name="GetListAllResourcesTC"></class>
+            <class name="GetListASingleResourceTC"></class>
+            <class name="GetListResourceNotFoundTC"/>
+            <class name="PostCreateUserTC"/>
+            <class name="PostUpdateUserTC"/>
+            <class name="DeleteUserTC"/>
+            <class name="PostRegisterTC"/>
+            <class name="PostRegisterUserNegativeTC"/>
+            <class name="GetLoginSuccessfulTC"/>
+            <class name="GetUnsuccessfulLoginTC"/>
+            <class name="GetDelayedResponseTC"/>
+
+
+        </classes>
+    </test>
+</suite>

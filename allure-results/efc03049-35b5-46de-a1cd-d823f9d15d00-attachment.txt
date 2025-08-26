@@ -1,0 +1,19 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '2 out of 14' test cases in the current suite                                        
+                                          Test Method: 'GetDelayedResponseTC.validateGetUsersWithDelay'                                          
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "200", status line: "HTTP/1.1 200 OK" @10-08-2025 23:23:45.0504 PM
+[ReportManager] Actual response status code "200" is successful (Between 200 and 299). @10-08-2025 23:23:45.0506 PM
+[ReportManager] Handle response; GET | Response Time: 3326ms. @10-08-2025 23:23:45.0528 PM
+[ReportManager] Get response status code; 200. @10-08-2025 23:23:45.0528 PM
+[ReportManager] Assert that "200" is equal to "200". @10-08-2025 23:23:45.0530 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:45.0531 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:45.0532 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0532 PM
+[ReportManager] Get response time; 3326. @10-08-2025 23:23:45.0533 PM
+[ReportManager] Assert that "3326" is less than "4000". @10-08-2025 23:23:45.0535 PM
+[ReportManager] Expected "4000", and actual "3326" @10-08-2025 23:23:45.0536 PM
+[ReportManager] Expected "4000", and actual "3326" @10-08-2025 23:23:45.0537 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0537 PM

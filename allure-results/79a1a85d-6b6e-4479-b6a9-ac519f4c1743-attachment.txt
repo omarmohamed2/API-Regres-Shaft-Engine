@@ -1,0 +1,37 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                       Starting Execution: '14 out of 14' test cases in the current suite                                       
+                                           Test Method: 'PostUpdateUserTC.validateUpdateUserResponse'                                           
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "200", status line: "HTTP/1.1 200 OK" @10-08-2025 23:23:49.0424 PM
+[ReportManager] Actual response status code "200" is successful (Between 200 and 299). @10-08-2025 23:23:49.0425 PM
+[ReportManager] Handle response; PUT | Response Time: 264ms. @10-08-2025 23:23:49.0469 PM
+[ReportManager] Get response status code; 200. @10-08-2025 23:23:49.0470 PM
+[ReportManager] Assert that "200" is equal to "200". @10-08-2025 23:23:49.0471 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:49.0471 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:49.0471 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0472 PM
+[ReportManager] Get response jsonvalue; name. @10-08-2025 23:23:49.0472 PM
+[ReportManager] Get response jsonvalue; job. @10-08-2025 23:23:49.0473 PM
+[ReportManager] Get response jsonvalue; updatedAt. @10-08-2025 23:23:49.0473 PM
+[ReportManager] Assert that "Jane Doe" is not NULL. @10-08-2025 23:23:49.0474 PM
+[ReportManager] Expected "null", and actual "Jane Doe" @10-08-2025 23:23:49.0474 PM
+[ReportManager] Expected "null", and actual "Jane Doe" @10-08-2025 23:23:49.0475 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0475 PM
+[ReportManager] Assert that "QA Engineer" is not NULL. @10-08-2025 23:23:49.0475 PM
+[ReportManager] Expected "null", and actual "QA Engineer" @10-08-2025 23:23:49.0476 PM
+[ReportManager] Expected "null", and actual "QA Engineer" @10-08-2025 23:23:49.0476 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0476 PM
+[ReportManager] Assert that "2025-08-10T20:23:49.256Z" is not NULL. @10-08-2025 23:23:49.0476 PM
+[ReportManager] Expected "null", and actual "2025-08-10T20:23:49.256Z" @10-08-2025 23:23:49.0476 PM
+[ReportManager] Expected "null", and actual "2025-08-10T20:23:49.256Z" @10-08-2025 23:23:49.0478 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0478 PM
+[ReportManager] Assert that "Jane Doe" is equal to "Jane Doe". @10-08-2025 23:23:49.0478 PM
+[ReportManager] Expected "Jane Doe", and actual "Jane Doe" @10-08-2025 23:23:49.0478 PM
+[ReportManager] Expected "Jane Doe", and actual "Jane Doe" @10-08-2025 23:23:49.0479 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0479 PM
+[ReportManager] Assert that "QA Engineer" is equal to "QA Engineer". @10-08-2025 23:23:49.0480 PM
+[ReportManager] Expected "QA Engineer", and actual "QA Engineer" @10-08-2025 23:23:49.0480 PM
+[ReportManager] Expected "QA Engineer", and actual "QA Engineer" @10-08-2025 23:23:49.0481 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:49.0481 PM

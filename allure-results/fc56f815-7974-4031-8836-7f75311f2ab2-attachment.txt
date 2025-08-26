@@ -1,0 +1,39 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '3 out of 14' test cases in the current suite                                        
+                                     Test Method: 'GetListASingleResourceTC.validateSingleResourceResponse'                                     
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "200", status line: "HTTP/1.1 200 OK" @10-08-2025 23:23:45.0763 PM
+[ReportManager] Actual response status code "200" is successful (Between 200 and 299). @10-08-2025 23:23:45.0765 PM
+[ReportManager] Handle response; GET | Response Time: 191ms. @10-08-2025 23:23:45.0830 PM
+[ReportManager] Get response status code; 200. @10-08-2025 23:23:45.0833 PM
+[ReportManager] Assert that "200" is equal to "200". @10-08-2025 23:23:45.0836 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:45.0839 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:45.0840 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0842 PM
+[ReportManager] Get response jsonvalue; data.id. @10-08-2025 23:23:45.0967 PM
+[ReportManager] Get response jsonvalue; data.name. @10-08-2025 23:23:45.0970 PM
+[ReportManager] Get response jsonvalue; data.year. @10-08-2025 23:23:45.0972 PM
+[ReportManager] Get response jsonvalue; data.color. @10-08-2025 23:23:45.0973 PM
+[ReportManager] Get response jsonvalue; data.pantone_value. @10-08-2025 23:23:45.0974 PM
+[ReportManager] Assert that "2" is not NULL. @10-08-2025 23:23:45.0976 PM
+[ReportManager] Expected "null", and actual "2" @10-08-2025 23:23:45.0976 PM
+[ReportManager] Expected "null", and actual "2" @10-08-2025 23:23:45.0976 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0976 PM
+[ReportManager] Assert that "fuchsia rose" is not NULL. @10-08-2025 23:23:45.0978 PM
+[ReportManager] Expected "null", and actual "fuchsia rose" @10-08-2025 23:23:45.0979 PM
+[ReportManager] Expected "null", and actual "fuchsia rose" @10-08-2025 23:23:45.0979 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0980 PM
+[ReportManager] Assert that "2001" is not NULL. @10-08-2025 23:23:45.0981 PM
+[ReportManager] Expected "null", and actual "2001" @10-08-2025 23:23:45.0982 PM
+[ReportManager] Expected "null", and actual "2001" @10-08-2025 23:23:45.0982 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0983 PM
+[ReportManager] Assert that "#C74375" is not NULL. @10-08-2025 23:23:45.0984 PM
+[ReportManager] Expected "null", and actual "#C74375" @10-08-2025 23:23:45.0984 PM
+[ReportManager] Expected "null", and actual "#C74375" @10-08-2025 23:23:45.0984 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0986 PM
+[ReportManager] Assert that "17-2031" is not NULL. @10-08-2025 23:23:45.0987 PM
+[ReportManager] Expected "null", and actual "17-2031" @10-08-2025 23:23:45.0988 PM
+[ReportManager] Expected "null", and actual "17-2031" @10-08-2025 23:23:45.0988 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:45.0988 PM

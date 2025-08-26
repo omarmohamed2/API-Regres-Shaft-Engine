@@ -1,0 +1,19 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '8 out of 14' test cases in the current suite                                        
+                                     Test Method: 'GetUnsuccessfulLoginTC.validateUnsuccessfulLoginResponse'                                     
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "400", status line: "HTTP/1.1 400 Bad Request" @10-08-2025 23:23:47.0589 PM
+[ReportManager] Actual response status code "400" matches the expected one "400". @10-08-2025 23:23:47.0589 PM
+[ReportManager] Handle response; POST | Target Status Code: 400 | Response Time: 291ms. @10-08-2025 23:23:47.0620 PM
+[ReportManager] Get response status code; 400. @10-08-2025 23:23:47.0621 PM
+[ReportManager] Assert that "400" is equal to "400". @10-08-2025 23:23:47.0622 PM
+[ReportManager] Expected "400", and actual "400" @10-08-2025 23:23:47.0622 PM
+[ReportManager] Expected "400", and actual "400" @10-08-2025 23:23:47.0623 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:47.0623 PM
+[ReportManager] Get response jsonvalue; error. @10-08-2025 23:23:47.0624 PM
+[ReportManager] Assert that "Missing password" is equal to "Missing password". @10-08-2025 23:23:47.0627 PM
+[ReportManager] Expected "Missing password", and actual "Missing password" @10-08-2025 23:23:47.0628 PM
+[ReportManager] Expected "Missing password", and actual "Missing password" @10-08-2025 23:23:47.0628 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:47.0628 PM

@@ -1,0 +1,43 @@
+
+[0;7m------------------------------------------------------------------------------------------------------------------------------------------------
+                                        Starting Execution: '6 out of 14' test cases in the current suite                                        
+                                           Test Method: 'GetListSingleUser.validateSingleUserResponse'                                           
+------------------------------------------------------------------------------------------------------------------------------------------------
+[0m
+[ReportManager] Response status code: "200", status line: "HTTP/1.1 200 OK" @10-08-2025 23:23:46.0875 PM
+[ReportManager] Actual response status code "200" is successful (Between 200 and 299). @10-08-2025 23:23:46.0876 PM
+[ReportManager] Handle response; GET | Response Time: 186ms. @10-08-2025 23:23:46.0904 PM
+[ReportManager] Get response status code; 200. @10-08-2025 23:23:46.0910 PM
+[ReportManager] Assert that "200" is equal to "200". @10-08-2025 23:23:46.0919 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:46.0921 PM
+[ReportManager] Expected "200", and actual "200" @10-08-2025 23:23:46.0923 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0924 PM
+[ReportManager] Get response jsonvalue; data[0].id. @10-08-2025 23:23:46.0928 PM
+[ReportManager] Get response jsonvalue; data[0].email. @10-08-2025 23:23:46.0929 PM
+[ReportManager] Get response jsonvalue; data[0].first_name. @10-08-2025 23:23:46.0932 PM
+[ReportManager] Get response jsonvalue; data[0].last_name. @10-08-2025 23:23:46.0938 PM
+[ReportManager] Get response jsonvalue; data[0].avatar. @10-08-2025 23:23:46.0944 PM
+[ReportManager] Assert that "7" is not NULL. @10-08-2025 23:23:46.0945 PM
+[ReportManager] Expected "null", and actual "7" @10-08-2025 23:23:46.0947 PM
+[ReportManager] Expected "null", and actual "7" @10-08-2025 23:23:46.0948 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0949 PM
+[ReportManager] Assert that "michael.lawson@reqres.in" is not NULL. @10-08-2025 23:23:46.0951 PM
+[ReportManager] Expected "null", and actual "michael.lawson@reqres.in" @10-08-2025 23:23:46.0953 PM
+[ReportManager] Expected "null", and actual "michael.lawson@reqres.in" @10-08-2025 23:23:46.0953 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0953 PM
+[ReportManager] Assert that "Michael" is not NULL. @10-08-2025 23:23:46.0955 PM
+[ReportManager] Expected "null", and actual "Michael" @10-08-2025 23:23:46.0956 PM
+[ReportManager] Expected "null", and actual "Michael" @10-08-2025 23:23:46.0956 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0956 PM
+[ReportManager] Assert that "Lawson" is not NULL. @10-08-2025 23:23:46.0959 PM
+[ReportManager] Expected "null", and actual "Lawson" @10-08-2025 23:23:46.0961 PM
+[ReportManager] Expected "null", and actual "Lawson" @10-08-2025 23:23:46.0961 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0961 PM
+[ReportManager] Assert that "https://reqres.in/img/faces/7-image.jpg" is not NULL. @10-08-2025 23:23:46.0965 PM
+[ReportManager] Expected "null", and actual "https://reqres.in/img/faces/7-image.jpg" @10-08-2025 23:23:46.0966 PM
+[ReportManager] Expected "null", and actual "https://reqres.in/img/faces/7-image.jpg" @10-08-2025 23:23:46.0967 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0967 PM
+[ReportManager] Assert that "michael.lawson@reqres.in" matches this regular expression "^[^\s@]+@[^\s@]+\.[^\s@]+$". @10-08-2025 23:23:46.0970 PM
+[ReportManager] Expected "^[^\s@]+@[^\s@]+\.[^\s@]+$", and actual "michael.lawson@reqres.in" @10-08-2025 23:23:46.0971 PM
+[ReportManager] Expected "^[^\s@]+@[^\s@]+\.[^\s@]+$", and actual "michael.lawson@reqres.in" @10-08-2025 23:23:46.0971 PM
+[ReportManager] Assertion passed @10-08-2025 23:23:46.0972 PM
